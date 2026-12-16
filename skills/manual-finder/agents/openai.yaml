@@ -1,0 +1,4 @@
+interface:
+  display_name: "S02 产品说明书搜索助手"
+  short_description: "查原厂说明书和安装图，提取所问参数并标明型号、图表和页码"
+  default_prompt: "用 $manual-finder 找这款减速机的原厂尺寸图，直接列出输出轴和法兰尺寸并标明页码。"

@@ -1,0 +1,25 @@
+{
+  "title": "虚构示例 · 输出轴不可改，仅比较列明的一次费用",
+  "requirements": {
+    "输出轴名义直径": {"min": 22, "max": 22, "unit": "mm"}
+  },
+  "basis": "人民币元，单台一次更换，外购费用含税",
+  "downtime_rate": 300,
+  "candidates": [
+    {
+      "name": "A",
+      "values": {"输出轴名义直径": {"value": 32, "unit": "mm"}},
+      "cost": {"basis": "人民币元，单台一次更换，外购费用含税", "purchase": 760, "modification": 0, "downtime_hours": 0, "other": 0}
+    },
+    {
+      "name": "B",
+      "values": {"输出轴名义直径": {"value": 22, "unit": "mm"}},
+      "cost": {"basis": "人民币元，单台一次更换，外购费用含税", "purchase": 980, "modification": 0, "downtime_hours": 2, "other": 0}
+    },
+    {
+      "name": "C",
+      "values": {"输出轴名义直径": {"value": 22, "unit": "mm"}},
+      "cost": {"basis": "人民币元，单台一次更换，外购费用含税", "purchase": 1200, "modification": 0, "downtime_hours": 0.5, "other": 0}
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "S01 工业配件替代专家"
+  short_description: "按现场约束找替代件，逐项核对安装和工况，再算改造与停机成本"
+  default_prompt: "用 $part-fit-check 查找可替代型号，说明哪些条件不能满足、还要核什么，再比较总费用。"
