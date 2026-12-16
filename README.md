@@ -1,5 +1,7 @@
 # Leon Industrial Skills · 工业配件工具箱
 
+**第一次用？先看 [豆包、DeepSeek、腾讯 WorkBuddy 操作步骤与试题](QUICKSTART.md)。** WorkBuddy 桌面端可按官方流程上传单项 ZIP。普通聊天复制文字版并附问题即可试用。
+
 把采购和工程师经常追问的两件事交给 AI 先核一遍。
 
 | 你想解决的问题 | 技能 | 看结果时先看什么 |

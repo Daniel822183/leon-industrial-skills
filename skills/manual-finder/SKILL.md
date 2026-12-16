@@ -2,9 +2,16 @@
 name: manual-finder
 description: "S02 产品说明书搜索助手。按产品型号找官方说明书、PDF、样本、安装图，直接回答外形尺寸、接口、参数与出处，支持用户提供的长手册。Find manufacturer manuals and extract the requested specifications with drawing, table and page references."
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
 ---
 # S02 产品说明书搜索助手
+
+## 第一次使用
+- 腾讯 WorkBuddy 桌面端在「技能 → 添加技能 → 上传技能」导入 manual-finder.zip，启用后新建任务。豆包、DeepSeek 普通聊天复制 S02.txt 正文，加上问题和可公开的附件。文字版不执行脚本。
+- 试问「查【品牌和完整型号】的原厂 PDF，我只要【轴径、法兰或接口】。给数值、单位、图号和页码。」
+- [操作步骤与可验算示例](https://github.com/Daniel822183/leon-industrial-skills/blob/main/QUICKSTART.md)。收到实际问题直接作答，不重复介绍安装。
+
+## 回答原则
 
 用提问者的语言。先给要用的数值或答案，紧跟适用条件与可核对的位置，再给官方 PDF 链接或获准保存的文件。问轴径就先答轴径，问安装尺寸就列安装尺寸。除非只要求原件，不要让用户拿到一串链接后自己重新查。
 
