@@ -1,0 +1,34 @@
+{
+  "basis": "同款纸盒，人民币含税，到同一地址，按自然日计",
+  "quantity": 100,
+  "deadline_days": 5,
+  "offers": [
+    {
+      "name": "A",
+      "basis": "同款纸盒，人民币含税，到同一地址，按自然日计",
+      "quantity": 100,
+      "price": 9.8,
+      "freight": 80,
+      "other": 0,
+      "arrival_days": 5
+    },
+    {
+      "name": "B",
+      "basis": "同款纸盒，人民币含税，到同一地址，按自然日计",
+      "quantity": 100,
+      "price": 10.2,
+      "freight": 0,
+      "other": 0,
+      "arrival_days": 3
+    },
+    {
+      "name": "C",
+      "basis": "同款纸盒，人民币含税，到同一地址，按自然日计",
+      "quantity": 100,
+      "price": 9.6,
+      "freight": 0,
+      "other": 0,
+      "arrival_days": 8
+    }
+  ]
+}

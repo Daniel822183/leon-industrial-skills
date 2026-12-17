@@ -1,0 +1,8 @@
+{
+  "basis": "CNY-ex-tax",
+  "quantity": 100,
+  "unit_cost": 80,
+  "fixed_cost": 0,
+  "target_margin_pct": 20,
+  "markup_pct": 20
+}

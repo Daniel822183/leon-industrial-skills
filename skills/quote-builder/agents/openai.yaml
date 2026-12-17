@@ -1,0 +1,4 @@
+interface:
+  display_name: "S10 自动报价助手"
+  short_description: "区分毛利率和加价率，复算单价和合计，分开生成内部核算与对外草稿"
+  default_prompt: "请用 $quote-builder 按目标毛利核算报价，单独生成只含客户可见信息的草稿。"

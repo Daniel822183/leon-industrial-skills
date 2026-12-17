@@ -1,0 +1,4 @@
+interface:
+  display_name: "S04 电气元器件选型助手"
+  short_description: "按电源、信号方向和负载等要求筛选候选元件，标明缺少哪些资料"
+  default_prompt: "请用 $electrical-selector 比较候选元件和现有接口，指出冲突和待核条件。"

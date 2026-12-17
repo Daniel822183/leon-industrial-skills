@@ -1,0 +1,32 @@
+{
+  "source": "题设 PLC 输入组，三线直流光电传感器",
+  "dc_v": 24,
+  "common_v": 0,
+  "active": "positive",
+  "load_ma": null,
+  "limit_ms": null,
+  "candidates": [
+    {
+      "name": "A",
+      "source": "候选A 题设参数",
+      "dc_min_v": 24,
+      "dc_max_v": 24,
+      "wires": 3,
+      "output": "NPN",
+      "max_ma": null,
+      "response_ms": null,
+      "levels_verified": null
+    },
+    {
+      "name": "B",
+      "source": "候选B 题设参数",
+      "dc_min_v": 24,
+      "dc_max_v": 24,
+      "wires": 3,
+      "output": "PNP",
+      "max_ma": null,
+      "response_ms": null,
+      "levels_verified": null
+    }
+  ]
+}

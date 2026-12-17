@@ -1,0 +1,4 @@
+interface:
+  display_name: "S03 机械图纸审核助手"
+  short_description: "核对图纸版本、尺寸链和漏标孔径，列出须向设计方确认的问题"
+  default_prompt: "请用 $drawing-review 检查图中尺寸能否同时成立，指出哪些标注还缺依据。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "S09 智能采购比价"
+  short_description: "统一税费、数量与交付条件，比较到货总价和放宽期限后的差额"
+  default_prompt: "请用 $purchase-compare 对比这些报价，告诉我按期到货时谁更省。"
